@@ -1,0 +1,18 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub/
+build/
+ios/Flutter/Flutter.framework/
+ios/Flutter/Flutter.podspec
+ios/Pods/
+ios/Runner.xcworkspace/
+android/.gradle/
+android/app/debug/
+**/GeneratedPluginRegistrant.*
+*.iml
+*.jks
+.idea/
+.vscode/
+android/local.properties
+flutter_*.png
